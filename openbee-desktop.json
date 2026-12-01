@@ -1,16 +1,16 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "description": "Desktop app with the OpenBee server built in",
   "homepage": "https://github.com/theopenbee/openbee",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.14/openbee-desktop-1.0.14-windows-amd64.exe#/OpenBee.exe",
-      "hash": "9bc567e52a52219eec8ac08ac966512e825745f27e821947f00aa9e36db3fcd0"
+      "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.15/openbee-desktop-1.0.15-windows-amd64.exe#/OpenBee.exe",
+      "hash": "1b3e9450fce1783e0988a264a3e738e75cc13ed0b8a31d7361dab35164e24bbc"
     },
     "arm64": {
-      "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.14/openbee-desktop-1.0.14-windows-arm64.exe#/OpenBee.exe",
-      "hash": "4519c3a7510d3eec23732caeae0b4cdf736e950aeecea5806765f5b8a0c16a75"
+      "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.15/openbee-desktop-1.0.15-windows-arm64.exe#/OpenBee.exe",
+      "hash": "39031401e31e78e66a7c18aa6b7c0afd8424ec06a48cfc8df2bc68814f6a9f45"
     }
   },
   "shortcuts": [
