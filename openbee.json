@@ -1,19 +1,19 @@
 {
-    "version": "1.0.21",
+    "version": "1.0.22",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.21/openbee-1.0.21-windows-amd64.zip",
+            "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.22/openbee-1.0.22-windows-amd64.zip",
             "bin": [
                 "openbee.exe"
             ],
-            "hash": "3ba189575909ed59559f57ba0244343c12309f0ada70b6adf57fe3d982fb4b8a"
+            "hash": "09ec5f4842f9bb5e8fc7df12c3498af4d38ed94aa9dafa3b0bc4585abd89ab4c"
         },
         "arm64": {
-            "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.21/openbee-1.0.21-windows-arm64.zip",
+            "url": "https://github.com/theopenbee/openbee/releases/download/v1.0.22/openbee-1.0.22-windows-arm64.zip",
             "bin": [
                 "openbee.exe"
             ],
-            "hash": "6651c78e7a7f74e53b23f991fb758289500bc36b1ed2a6b000da7564129e0cf5"
+            "hash": "6263627d5bc9bbce5eada1211bd9ffac08e0c8b50065d623018780427aa3b9e3"
         }
     },
     "homepage": "https://github.com/theopenbee/openbee",
